@@ -1,1 +1,2 @@
 Exercise remote checkout a open G3
+Exercise remote checkout a update G3
